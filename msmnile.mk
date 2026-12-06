@@ -185,7 +185,7 @@ endif
 # Device-specific settings
 PRODUCT_PACKAGES += \
     DSPVolumeSynchronizer \
-    LunarisDolby \
+    DolbyAtmos \
     XiaomiParts
 
 # Display
